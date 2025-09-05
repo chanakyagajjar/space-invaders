@@ -1,63 +1,79 @@
-Python Space Invaders
-
+# **👾 Python Space Invaders**
 A modern remake of the classic Space Invaders arcade game built with Python and Pygame.
 Shoot down aliens, defend your base, and aim for the highest score!
 
-Features
+## **👾 Features**
 
-Smooth spaceship controls (move & shoot with cooldown system).
+🎮 Smooth spaceship controls (move & shoot with cooldown system).
 
-Multiple alien types with different point values.
+👽 Multiple alien types with different point values.
 
-Mystery Ship that appears randomly for bonus points.
+🚀 Mystery Ship that appears randomly for bonus points.
 
-Obstacles that can be destroyed by lasers.
+🛡️ Obstacles that can be destroyed by lasers.
 
-Score tracking & persistent high score system.
+🏆 Score tracking & persistent high score system.
 
-3 lives system with game over and level complete screens.
+❤️ 3 lives system with game over and level complete screens.
 
-Retro-style sounds, graphics, and fonts for an authentic vibe.
+🕹️ Retro-style sounds, graphics, and fonts for an authentic vibe.
 
-Project Structure
-SpaceInvaders/
-│── main.py
-│── game.py
-│── spaceship.py
-│── alien.py
-│── obstacle.py
-│── laser.py
-│── highscore.txt
-│
-├── Graphics/
-│   ├── spaceship.png
-│   ├── alien_1.png
-│   ├── alien_2.png
-│   ├── alien_3.png
-│   └── mystery.png
-│
-├── Sounds/
-│   ├── explosion.ogg
-│   ├── laser.ogg
-│   └── music.ogg
-│
-└── Font/
-    └── monogram.ttf
+## **👾 Project Structure**
+📁 SpaceInvaders(
 
-Controls
+    📁 Graphics( 
+          
+        🖼️ spaceship.png
+        
+        🖼️ alien_1.png
+        
+        🖼️ alien_2.png
+        
+        🖼️ alien_3.png
+        
+        🖼️ mystery_ship.png)
+    
+    📁 Sounds(
+        
+        🎵 explosion.ogg
+        
+        🎵 music.ogg
+        
+        🎵 laser.ogg)
+    
+    📁 Font(
+        
+        🔤 monogram.ttf)
+    
+    🐍 main.py
+    
+    🐍 game.py
+    
+    🐍 spaceship.py
+    
+    🐍 alien.py
+    
+    🐍 obstacle.py
+    
+    🐍 laser.py)
 
-Arrow Keys (← →) → Move spaceship
+## **👾 Controls**
 
-Spacebar → Shoot laser
+• Arrow Keys (← →): Move spaceship
 
-R → Restart after game over
+• Spacebar: Shoot lasers
 
-Technologies Used
+• R: Restart game upon losing or winning
 
-Python 3.11
+## **👾 Technologies Used**
 
-Pygame (Community Edition)
+• Python 3.11
 
-SDL2 (via Pygame)
+• Pygame (Community Edition)
 
-Custom pixel graphics & retro sound effects
+• SDL2 (via Pygame)
+
+• Custom pixel graphics & retro sound effects
+
+## **👾 Author**
+Chanakya Gajjar
